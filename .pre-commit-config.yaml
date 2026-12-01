@@ -24,12 +24,12 @@ repos:
       - id: copyright
       - id: poetry-lock
         additional_dependencies:
-          - poetry==2.5.1 # pypi
+          - poetry==2.5.2 # pypi
         exclude: ^(pyproject\.toml|\.github/publish/pyproject\.toml)$
       - id: canonicalize
       - id: uv-lock
         additional_dependencies:
-          - uv==0.13.8 # pypi
+          - uv==0.13.9 # pypi
         files: ^\.github/publish/pyproject\.toml$
   - repo: https://github.com/codespell-project/codespell
     rev: v2.4.3
@@ -89,6 +89,6 @@ repos:
       - id: jsonschema-validator
         files: ^\.github/publish\.yaml$
   - repo: https://github.com/renovatebot/pre-commit-hooks
-    rev: 44.239.1
+    rev: 44.259.0
     hooks:
       - id: renovate-config-validator
